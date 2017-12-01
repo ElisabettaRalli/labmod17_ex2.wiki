@@ -3,7 +3,7 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/ref/Vite%201.JPG)
 * #### Si crea una Molla (_Spring_) dal menù _Object Type_ -> _Dynamic Object_
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2001.PNG)
-* #### Si regolano i parametri _Height_, _Diameter_, _Turns_, _Seg/Turns_ a seconda delle nostre esigenze. Se, per esempio, dobbiamo realizzare una vite che abbia un foro esagonale, si decidere di segnare 6 sul parametro _Seg/Turns_. Inoltre, il parametro _Diameter_ nella casella _Round Wire_ deve essere 1 e _Slides_ 4, affinché la nostra molla abbia una sezione quadrata.
+* #### Si regolano i parametri _Height_, _Diameter_, _Turns_, _Seg/Turns_ a seconda delle nostre esigenze. Se, per esempio, dobbiamo realizzare una vite che abbia un foro esagonale, si decide di segnare 6 sul parametro _Seg/Turns_. Inoltre, il parametro _Diameter_ nella casella _Round Wire_ deve essere 1 e _Slides_ 4, affinché la nostra molla abbia una sezione quadrata.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2002.PNG)
 * #### A questo punto si eliminano (Canc.) i bordi interni della figura generata: _Edit Poly_ -> _Border_.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2003.PNG)
@@ -18,7 +18,7 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2008.PNG)
 * #### Deselezioniamo gli spigoli più interni delle facce che si sono venute a creare con il comando _Bridge_.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2009.PNG)
-* #### Selezioniamo il comando _Bridge_. Dal menù _Edit Poly_ selezioniamo _Faces_: si evidenzieranno automaticamente le facce che si sono create con il comando _Bridge_.
+* #### Selezioniamo il comando _Bridge_. in modo da chiudere tutti gli altri "fori". Dal menù _Edit Poly_ selezioniamo _Faces_: si evidenzieranno automaticamente le facce che si sono create con il comando _Bridge_.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2010.PNG)
 * #### Dal menù _Edit Poly_ selezioniamo _Element_ (cubetto) e con _Ctrl_ attivo selezioniamo l'oggetto. Clicchiamo poi sul comando _Flip_.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2011.PNG)
@@ -28,7 +28,7 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2013.PNG)
 * #### Dal menù di _Edit Poly_ si seleziona il comando _Bevel_, nello specifico il rettangolino alla sua destra che ci permetterà di modificare importanti parametri. Per esempio, nella prima icona indicare "_Local Normal_": le altre due icone a piacimento.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2014.PNG)
-* ### Dal menù _Edit Poly_ selezionare _Border_. Selezioniamo il bordo superiore e con il comando _Allign_ facciamo in modo che i bordi siano allineati lungo l'asse z.
+* #### Dal menù _Edit Poly_ selezionare _Border_. Selezioniamo il bordo superiore e con il comando _Allign_ facciamo in modo che i bordi siano allineati lungo l'asse z.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2015.PNG)
 * #### Nella maggior parte dei casi risulterà che 2 vertici non combacino perfettamente. Allora, con l'_Edit Poly_ selezionato sui _Vertex_, si selezionano i vertici in questione e, successivamente, si clicca sul comando _Collapse_. Si noterà che i vertici si saranno leggermente avvicinati. Si ripete questo piccolo procedimento fino a che questi ultimi non si trovino nella medesima posizione. E' importante che i vertici si trovino nello stesso punto per poter procedere con la modellazione.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2016.PNG)
@@ -40,9 +40,9 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2001.PNG)
 * #### Dal menù _Edit Poly_ si seleziona _Vertex_: si evidenziano i vertici superiori di questa nuovo solido. Li modifichiamo con il comando _Scale_ in modo da ottenere un prisma a base esagonale rovesciato (la base maggiore deve essere quella superiore).
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2002.PNG)
-* #### Da questo nuovo solido ne creiamo un altro, con lo stesso procedimento. L'altezza di quest'ultimo deve essere molto più grande del precedente.
+* #### Seconda sottoparte: da questo nuovo solido ne creiamo un altro, con lo stesso procedimento. L'altezza di quest'ultimo deve essere molto più grande del precedente.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2003.PNG)
-* #### Generiamo l'ultimo solido, il quarto con lo stesso metodo.
+* #### Terza sottoparte: generiamo l'ultimo solido, il quarto con lo stesso metodo.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2004.PNG)
 * #### Scaliamo di nuovo, in modo che la base maggiore del prisma sia molto più grande di quella minore.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2005.PNG)
@@ -50,3 +50,9 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2006.PNG)
 * #### Con il comando _Extrude_ estrudiamo la faccia in modo da generare il foro esagonale.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2007.PNG)
+* #### Dal menù _Edit Poly_ si seleziona _Edges_. Si evidenziano i lati che compongono il foro esagonale. Dal menù _Edit Edges_ (casella a destra) si modifica il valore _Crease_ da 0 a 1,0.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2008.PNG)
+* #### A questo punto possiamo applicare il _Turbosmooth_, con una iterazione pari a 2.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2009.PNG)
+#### Modello terminato senza gli _Edges_.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2010.PNG)
