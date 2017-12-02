@@ -5,7 +5,7 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2001.PNG)
 * #### Si regolano i parametri _Height_, _Diameter_, _Turns_, _Seg/Turns_ a seconda delle nostre esigenze. Se, per esempio, dobbiamo realizzare una vite che abbia un foro esagonale, si decide di segnare 6 sul parametro _Seg/Turns_. Inoltre, il parametro _Diameter_ nella casella _Round Wire_ deve essere 1 e _Slides_ 4, affinché la nostra molla abbia una sezione quadrata.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2002.PNG)
-* #### A questo punto si eliminano (Canc.) i bordi interni della figura generata: _Edit Poly_ -> _Border_.
+* #### A questo punto si eliminano (Canc.) i bordi interni della figura generata: _Edit Poly_ -> _Edges_.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2003.PNG)
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2004.PNG)
 #### Fino ad ottenere una figura piana, modificando poi il colore, affinché sia il più neutro possibile (grigio chiaro).
