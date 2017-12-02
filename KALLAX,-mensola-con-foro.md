@@ -1,4 +1,4 @@
-# Come realizzare i fori su una mensola:
+## Come realizzare i fori su una mensola:
 
 * #### Per prima cosa si realizza un _box_, e si modella per renderlo il più possibile simile alla forma di una mensola.
 * #### Dopo aver selezionato _Edit Poly_ con il comando _Chamfer_ seleziono gli spigoli del box per rendere gli angoli di esso più morbidi. In questo modo ho concluso la struttura della mensola.
