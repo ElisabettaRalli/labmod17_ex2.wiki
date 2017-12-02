@@ -56,3 +56,33 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2009.PNG)
 #### Modello terminato senza gli _Edges_.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20104321%2010.PNG)
+
+## **Componente 101372**
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/ref/Vite%203.PNG)
+* #### Dal menù _Object Type_ selezioniamo _Cylinder_ e realizziamo un cilindro che abbia raggio e altezza a piacere (ma che sia abbastanza affidabile alla realtà). Per quanto riguarda le _Slides_ segniamo 10, che corrisponde al numero di incavi della vite.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2001.PNG)
+* #### _Edit Poly_ -> _Vertex_: selezioniamo i vertici superiori del cilindro e, con il comando Scale, scaliamo affinché si ottenga un solido che abbia la base maggiore sulla parte superiore.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2002.PNG)
+* #### _Edit Poly_ -> _Faces_: selezioniamo la faccia superiore e, con il comando _Extrude_, la estrudiamo ad un'altezza proporzionale con quella reale.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2003.PNG)
+* #### Si ripete nuovamente il passaggio per generare un altro solido, che sarà uguale, in altezza e larghezza, al primo generato.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/VIte%20101372%2004.PNG)
+* #### _Edit Poly_ -> _Vertex_: selezioniamo i vertici superiori di questo nuovo solido e, con il comando _Scale_, scaliamo affinché si ottenga un solido che abbia la base minore sulla parte superiore. In pratica, il risultato sarà come il primo prisma generato ma specchiato.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2005.PNG)
+* #### _Edit Poly_ -> _Faces_: selezioniamo, uno sì e uno no, le facce verticali centrali della vite.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2006.PNG)
+* #### Con il comando _Bevel_ realizziamo gli incavi della vite, regolando i parametri a piacere.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2007.PNG)
+* #### _Edit Poly_ -> _Edges_: selezioniamo, un blocco alla volta, i lati corrispondenti a questi nuovi "fori".
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2008.PNG)
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2009.PNG)
+* #### Dal menù _Edit Edges_ cambiare il valore _Crease_ da 0 a 1,0. Ripetere questo procedimento per tutti gli altri fori.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2010.png)
+* #### Ripetere il passaggio anche per gli _Edges_ corrispondenti alla base maggiore del primo cilindro generato e per gli _Edges_ corrispondenti alla base minore dell'ultimo cilindro generato.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2011.PNG)
+* #### Ripetere il passaggio anche per gli _Edges_ conclusivi dei cilindri.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2012.PNG)
+* #### Applichiamo adesso il _Turbosmooth_: il cambio di parametro di _Crease_ ci ha permesso di non modificare la forma dei fori. L'_Iterations_ si sceglie a piacere.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2013.PNG)
+#### Vite 101372 conclusa.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2014.PNG)
