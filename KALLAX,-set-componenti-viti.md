@@ -122,3 +122,19 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2015.PNG)
 * #### Eliminare le facce in più con _Canc_.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2016.PNG)
+
+## **Componente 100372**
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/ref/Vite%20100372.PNG)
+* #### Si crea una molla (_Spring_) che abbia i _Seg/Turns_ pari a 40.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20100372%2001.PNG)
+* #### Si modella tutta la base della vite.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20100372%2002.PNG)
+* #### _Edit Poly_ -> _Faces_: con il comando Extrude si estrude la faccia superiore della vite.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20100372%2003.PNG)
+* #### _Edit Poly_ -> _Vertex_: con il comando _Scale_ si scalano i vertici superiori dell'oggetto, in modo da creare un prisma che abbia la base maggiore sulla parte superiore dell'oggetto.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20100372%2004.PNG)
+* #### _Edit Poly_ -> _Faces_: con il comando _Inset_ si realizza un cerchio concentrico di raggio minore rispetto a quello da qual si genera.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20100372%2005.PNG)
+* #### Ripetendo i passaggi della `Vite 118331`, si ottiene una vite con foro a croce.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20100372%2006.PNG)
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20100372%2007.PNG)
