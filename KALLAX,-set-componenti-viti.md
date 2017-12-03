@@ -86,3 +86,39 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2013.PNG)
 #### Vite 101372 conclusa.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20101372%2014.PNG)
+
+## **Componente 118331**
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/ref/Vite%202.JPG)
+* #### Si crea una molla (_Spring_) che abbia i _Seg/Turns_ pari a 40, che ci serviranno per la modellazione della vite.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2001.PNG)
+* #### Una volta terminata la parte iniziale della vite, procediamo con quella centrale e terminale. Per fare ciò è necessario lavorare con un nuovo solido, un cilindro, costituito da 40 segmenti. Attivando gli _Snap Vertex_, creiamo il cilindro a partire dal centro della vite e facciamo in modo che il suo raggio corrisponda, più o meno, con quello del corpo iniziale. Successivamente facciamo in modo che questo abbia una piccola altezza, proporzionale a quella reale.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2002.PNG)
+* #### _Edit Poly_ -> _Faces_: selezioniamo l'intera faccia superiore e, con il comando _Extrude_, estrudiamola. Selezioniamo successivamente 36 facce di questo solido.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2003.PNG)
+* #### Con il comando _Bevel_ estrudiamo internamente le facce selezionate, facendole il più possibile simili alla realtà.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2004.PNG)
+* #### _Edit Poly_ -> _Faces_: selezioniamo tutta la faccia superiore e, con il comando _Extrude_, estrudiamola.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2005.PNG)
+* #### Con la faccia superiore ancora selezionata, con il comando _Inset_ realizziamo una nuova faccia, concentrica a questo nuovo cilindro e di raggio minore. 
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2006.PNG)
+* #### Con il comando _Extrude_ estrudiamola.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2007.PNG)
+* #### Da questo nuovo cilindro creiamone un altro sempre con il comando _Inset_. In questo caso lavoriamo all'inverso: invece di creare un cilindro più piccolo, ne andremo a creare uno, sempre concentrico, ma di raggio maggiore.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2007.PNG)
+* #### Una volta realizzato l'ultimo cilindro, con il comando _Inset_ realizziamo un cerchio, all'interno del quale andremo a realizzare il foro a forma di croce.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2008.PNG)
+* #### _Edit Poly_ -> _Vertex_: selezioniamo 4 vertici, 2 superiori e 2 speculari inferiori, e con il comando _Connect_ connettiamoli.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2009.PNG)
+* #### Selezioniamo gli altri vertici della croce. Connettiamoli in questo caso a 2 a 2: infatti la presenza del nuovo _Edge_ impedisce ai vertici speculari di connettersi.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2010.PNG)
+* #### _Edit Poly_ -> _Edges_: selezioniamo lo spigolo centrale e uno dei due appena creati. A questo punto utilizziamo il comando _Connect_ con il parametro 2 nella prima casella: in questo modo si creeranno due nuovi segmenti.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2011.PNG)
+* #### _Edit Poly_ -> _Vertex_: selezioniamo i vertici di questi nuovi segmenti e sposiamoli in modo da realizzare due segmenti perpendicolari a quello centrale.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2012.PNG)
+* #### Fare lo stesso anche per l'altra parte.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2013.PNG)
+* #### _Edit Poly_ -> _Faces_: selezionare le facce appena create e, con il comando _Extrude_, estrudere le facce verso l'intero del solido, per creare il foro.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2014.PNG)
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2015.PNG)
+* #### Eliminare le facce in più con _Canc_.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2016.PNG)
