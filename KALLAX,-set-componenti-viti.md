@@ -112,12 +112,13 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2011.PNG)
 * #### _Edit Poly_ -> _Vertex_: selezioniamo i vertici di questi nuovi segmenti e sposiamoli in modo da realizzare due segmenti perpendicolari a quello centrale.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2012.PNG)
-* #### Fare lo stesso anche per l'altra parte.
+* #### Fare lo stesso anche per l'altra parte. Fare in modo che i segmenti siano uniti in modo che formino un quadrato al centro.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2013.PNG)
 * #### _Edit Poly_ -> _Faces_: selezionare le facce appena create e, con il comando _Extrude_, estrudere le facce verso l'intero del solido, per creare il foro.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2014.PNG)
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2015.PNG)
-* #### Eliminare le facce in più con _Canc_.
+* #### Selezionare i segmenti della "croce" e portare il valore di _Crease_ a 1,0.
+* #### Aggiungere i loop lungo l'intera vite in modo che essa sia modellabile dal _Turbosmooth_.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2016.PNG)
 
 ## **Componente 100372**
