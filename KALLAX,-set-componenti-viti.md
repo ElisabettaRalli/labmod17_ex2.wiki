@@ -90,9 +90,9 @@
 
 ## **Componente 118331**
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/ref/Vite%202.JPG)
-* #### Si crea una molla (_Spring_) che abbia i _Seg/Turns_ pari a 40, che ci serviranno per la modellazione della vite.
+* #### Si crea una molla (_Spring_) che abbia i _Seg/Turns_ pari a 12, che ci serviranno per la modellazione della vite.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2001.PNG)
-* #### Una volta terminata la parte iniziale della vite, procediamo con quella centrale e terminale. Per fare ciò è necessario lavorare con un nuovo solido, un cilindro, costituito da 40 segmenti. Attivando gli _Snap Vertex_, creiamo il cilindro a partire dal centro della vite e facciamo in modo che il suo raggio corrisponda, più o meno, con quello del corpo iniziale. Successivamente facciamo in modo che questo abbia una piccola altezza, proporzionale a quella reale.
+* #### Una volta terminata la parte iniziale della vite, procediamo con quella centrale e terminale. Per fare ciò è necessario lavorare con un nuovo solido, un cilindro, costituito da 12 segmenti. Attivando gli _Snap Vertex_, creiamo il cilindro a partire dal centro della vite e facciamo in modo che il suo raggio corrisponda, più o meno, con quello del corpo iniziale. Successivamente facciamo in modo che questo abbia una piccola altezza, proporzionale a quella reale.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2002.PNG)
 * #### _Edit Poly_ -> _Faces_: selezioniamo l'intera faccia superiore e, con il comando _Extrude_, estrudiamola. Selezioniamo successivamente 36 facce di questo solido.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2003.PNG)
