@@ -95,9 +95,8 @@
 * #### Una volta terminata la parte iniziale della vite, procediamo con quella centrale e terminale. Per fare ciò è necessario lavorare con un nuovo solido, un cilindro, costituito da 12 segmenti. Attivando gli _Snap Vertex_, creiamo il cilindro a partire dal centro della vite e facciamo in modo che il suo raggio corrisponda, più o meno, con quello del corpo iniziale. Successivamente facciamo in modo che questo abbia una piccola altezza, proporzionale a quella reale.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2002.PNG)
 * #### _Edit Poly_ -> _Faces_: selezioniamo l'intera faccia superiore e, con il comando _Extrude_, estrudiamola. Con il comando _Swift Loop_ si aggiungono 2 nuovi loop a 4 facce. Sì selezionano tutte le facce, tranne quelle nuove.
-![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2003.PNG)
 * #### Con il comando _Bevel_ estrudiamo internamente le facce selezionate, facendole il più possibile simili alla realtà.
-![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2004.PNG)
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2005.PNG)
 * #### Realizziamo un nuovo cilindro che abbia il centro sulla faccia del cilindro precedentemente creato. Anch'esso sarà fatto con 12 lati.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2005bis.PNG)
 * #### Con la faccia superiore ancora selezionata, con il comando _Inset_ realizziamo una nuova faccia, concentrica a questo nuovo cilindro e di raggio minore. 
