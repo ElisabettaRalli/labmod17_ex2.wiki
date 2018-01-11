@@ -107,9 +107,7 @@
 * #### Una volta realizzato l'ultimo cilindro, con il comando _Inset_ realizziamo 2 cerchi. All'interno dell'ultimo andremo a realizzare il foro a forma di croce.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2008.PNG)
 * #### _Edit Poly_ -> _Vertex_: selezioniamo 4 vertici, 2 superiori e 2 speculari inferiori, e con il comando _Connect_ connettiamoli.
-![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2009.PNG)
-* #### Selezioniamo gli altri vertici della croce. Connettiamoli in questo caso a 2 a 2: infatti la presenza del nuovo _Edge_ impedisce ai vertici speculari di connettersi.
-![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2010.PNG)
+* #### Selezioniamo gli altri vertici della croce. Connettiamoli in questo caso a 2 a 2: infatti la presenza del nuovo 
 * #### _Edit Poly_ -> _Edges_: selezioniamo lo spigolo centrale e uno dei due appena creati. A questo punto utilizziamo il comando _Connect_ con il parametro 2 nella prima casella: in questo modo si creeranno due nuovi segmenti.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2011.PNG)
 * #### _Edit Poly_ -> _Vertex_: selezioniamo i vertici di questi nuovi segmenti e sposiamoli in modo da realizzare due segmenti perpendicolari a quello centrale.
