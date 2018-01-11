@@ -116,10 +116,9 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2013.PNG)
 * #### _Edit Poly_ -> _Faces_: selezionare le facce appena create e, con il comando _Extrude_, estrudere le facce verso l'intero del solido, per creare il foro.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2014.PNG)
-![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2015.PNG)
 * #### Selezionare i segmenti della "croce" e portare il valore di _Crease_ a 1,0.
 * #### Aggiungere i loop lungo l'intera vite in modo che essa sia modellabile dal _Turbosmooth_.
-![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2016.PNG)
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2015.PNG)
 
 ## **Componente 100372**
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/ref/Vite%20100372.PNG)
