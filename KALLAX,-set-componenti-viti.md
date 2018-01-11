@@ -33,6 +33,7 @@
 * #### Nella maggior parte dei casi risulterà che 2 vertici non combacino perfettamente. Allora, con l'_Edit Poly_ selezionato sui _Vertex_, si selezionano i vertici in questione e, successivamente, si clicca sul comando _Collapse_. Si noterà che i vertici si saranno leggermente avvicinati. Si ripete questo piccolo procedimento fino a che questi ultimi non si trovino nella medesima posizione. E' importante che i vertici si trovino nello stesso punto per poter procedere con la modellazione.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%2016.PNG)
 * #### Si ripete il procedimento anche per il bordo inferiore. Una volta fatto questo si selezioniamo i vertici superiori della molla e, con il comando _Cap Holes_, si chiude la figura generando una nuova faccia, che ci servirà modellare la parte superiore della vite. Stessa cosa si fa anche nella parte inferiore.
+* #### Si selezionano tutti i comandi generati (_Spring_, _Edit Poly_, _Cap Holes_, _Edit Poly_, _Cap Holes_), tasto destro su di essi e si "collassano" con il comando _Collapse All_. Si genera in questo modo un _Editable Poly_ che ci servirà come inizio per modellare la parte superiore della vite.
 
 ## Parte superiore della Vite 104321, 104322.
 #### Essa è suddivisa in 3 sottoparti.
