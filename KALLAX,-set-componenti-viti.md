@@ -104,8 +104,7 @@
 * #### Con il comando _Extrude_ estrudiamola.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2007.PNG)
 * #### Da questo nuovo cilindro creiamone un altro sempre con il comando _Inset_. In questo caso lavoriamo all'inverso: invece di creare un cilindro più piccolo, ne andremo a creare uno, sempre concentrico, ma di raggio maggiore.
-![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2007.PNG)
-* #### Una volta realizzato l'ultimo cilindro, con il comando _Inset_ realizziamo un cerchio, all'interno del quale andremo a realizzare il foro a forma di croce.
+* #### Una volta realizzato l'ultimo cilindro, con il comando _Inset_ realizziamo 2 cerchi. All'interno dell'ultimo andremo a realizzare il foro a forma di croce.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2008.PNG)
 * #### _Edit Poly_ -> _Vertex_: selezioniamo 4 vertici, 2 superiori e 2 speculari inferiori, e con il comando _Connect_ connettiamoli.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2009.PNG)
