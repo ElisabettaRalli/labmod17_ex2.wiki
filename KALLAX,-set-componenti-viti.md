@@ -125,7 +125,7 @@
 
 ## **Componente 100372**
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/ref/Vite%20100372.PNG)
-* #### Si crea una molla (_Spring_) che abbia i _Seg/Turns_ pari a 40.
+* #### Si crea una molla (_Spring_) che abbia i _Seg/Turns_ pari a 12.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20100372%2001.PNG)
 * #### Si modella tutta la base della vite.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20100372%2002.PNG)
