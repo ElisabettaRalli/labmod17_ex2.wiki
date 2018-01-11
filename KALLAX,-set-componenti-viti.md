@@ -98,8 +98,8 @@
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2003.PNG)
 * #### Con il comando _Bevel_ estrudiamo internamente le facce selezionate, facendole il più possibile simili alla realtà.
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2004.PNG)
-* #### _Edit Poly_ -> _Faces_: selezioniamo tutta la faccia superiore e, con il comando _Extrude_, estrudiamola.
-![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2005.PNG)
+* #### Realizziamo un nuovo cilindro che abbia il centro sulla faccia del cilindro precedentemente creato. Anch'esso sarà fatto con 12 lati.
+![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2005bis.PNG)
 * #### Con la faccia superiore ancora selezionata, con il comando _Inset_ realizziamo una nuova faccia, concentrica a questo nuovo cilindro e di raggio minore. 
 ![](https://github.com/ElisabettaRalli/labmod17_ex2/blob/master/img/tutorial/Vite%20118331%2006.PNG)
 * #### Con il comando _Extrude_ estrudiamola.
